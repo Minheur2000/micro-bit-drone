@@ -126,7 +126,7 @@ function radioSendData () {
     radio.sendValue("Pd", Math.round(imuPitch))
     radio.sendValue("Rd", Math.round(imuRoll))
     radio.sendValue("Td", input.temperature())
-    radio.sendValue("B", batterymVoltSmooth)
+    radio.sendValue("B", airbit.batterymVolt())
     radio.sendValue("G", input.acceleration(Dimension.Z))
     radio.sendValue("S", input.soundLevel())
 }
